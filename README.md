@@ -44,7 +44,7 @@ The objective was twofold:
 * `Classification Models.ipynb`: Iterative testing of boosting, bagging, and linear models.
 * `Segmentation Model.ipynb`: PCA and K-Means pipeline for customer persona generation.
 * `WOE Encoding.ipynb`: Specialized encoding experiments for high-cardinality features.
-* `Consensus Scores.csv`: Quantitative feature ranking results.
+* `Consensus Scores.xlsx`: Quantitative feature ranking results.
 * `JP Morgan Take Home Assessment Applied AI.pdf`: Formal summary of findings and strategic recommendations.
 
 ## Performance Reflection
